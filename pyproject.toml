@@ -1,0 +1,18 @@
+[project]
+name = "x-ai-trends-agent"
+version = "0.1.0"
+description = "Fetches trending AI discussions from X and sends to Telegram"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "requests>=2.32.5",
+    "strands-agents[bedrock,openai]>=1.29.0",
+]
+
+[project.scripts]
+x-ai-trends = "x_ai_trends.agent:main"
+
+[tool.uv]
+package = true
+
+[tool.uv.sources]
